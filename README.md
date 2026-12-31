@@ -1,5 +1,5 @@
 # data-analytics-portfolio
-I am a Computer Systems Engineer with years of combined IT and Data-related experience.
+I am a Computer Systems Engineer with 2 years of combined IT and Data-related experience.
 I have practical skills in SQL, Microsoft Excel and Power BI, with an interest in data 
 analytics, Business Intelligence and data-driven decision-making.
 This Portfolio showcases my projects, technical skills and ability to transform raw
@@ -23,9 +23,11 @@ Data, preparation, Analysis, PivotTables, and Interactive Dashboards
 Interactive Dashboards, Business KPIs and Data visualization
 
 PROFESIONAL EXPERIENCE 
-Masa Square Hotel - IT Officer and Data related experience  (1 year and 4 months)
-
 BOCRA Botsalano - IT and Data related experience (1 year )
+
+Ministry Of Lower Education - Data related experience (1 year) 
+
+Masa Square Hotel - IT Officer and Data related experience  (1 year and 4 months)
 
 CAREER INTERST 
 Data Analyst
